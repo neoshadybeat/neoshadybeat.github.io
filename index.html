@@ -1466,7 +1466,7 @@
                 <div class="timeline-role" data-i18n="exp.role_cto">Chief Technology Officer</div>
                 <div class="timeline-location" data-i18n="exp.loc_madrid">Madrid, Spain</div>
                 <ul class="timeline-bullets" data-i18n="exp.rideon_cto">
-                    <li><strong>Promoted from Architect to CTO</strong> to own the full technology strategy of the eSharing mobility platform (remote since 2020).</li><li>Scaled the engineering organization and introduced <strong>OKRs</strong> for the tech department.</li><li>Drove <strong>event-driven architecture on AWS Kinesis</strong>; optimized container orchestration on <strong>ECS</strong>, cutting infrastructure cost ~30%.</li><li>Directly accountable for <strong>uptime (99.99%), security and technical due diligence</strong> with investors.</li><li><strong>Vendor and partner contracts</strong> (M2M and cybersecurity with Telefónica); technical counterpart for city councils in <strong>Miami, Dundee, Leicester and Pamplona</strong>.</li><li>Operations &amp; logistics: internal tooling, metrics, SLAs and reporting dashboards.</li><li><strong>End-to-end observability</strong>: instrumented every service with <strong>OpenTracing / OpenTelemetry</strong> (distributed tracing), structured metrics and alerting (New Relic, Datadog, CloudWatch, Kibana, Sentry, PagerDuty) — from request to database.</li>
+                    <li><strong>Promoted from Architect to CTO</strong> to own the full technology strategy of the eSharing mobility platform (remote since 2020).</li><li>Scaled the engineering organization and introduced <strong>OKRs</strong> for the tech department.</li><li>Drove <strong>event-driven architecture on AWS Kinesis</strong>; optimized container orchestration on <strong>ECS</strong>, cutting infrastructure cost ~30%.</li><li>Directly accountable for <strong>uptime (99.99%), security and technical due diligence</strong> with investors.</li><li><strong>Vendor and partner contracts</strong> (M2M and cybersecurity with Telefónica); technical counterpart for city councils in <strong>Miami, Dundee, Leicester and Pamplona</strong>.</li><li>Operations &amp; logistics: internal tooling, metrics, SLAs and reporting dashboards.</li><li><strong>End-to-end observability</strong>: instrumented every service with <strong>OpenTracing / OpenTelemetry</strong> (distributed tracing), structured metrics and alerting (New Relic, Datadog, CloudWatch, Kibana, Sentry, PagerDuty), from request to database.</li>
                 </ul>
                 <div class="timeline-tags">
                     <span class="tag tag-cloud">AWS</span><span class="tag tag-cloud">Terraform</span><span class="tag tag-cloud">Kinesis</span>
@@ -1724,6 +1724,7 @@
             <h3><span class="seek-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> <span data-i18n="seek.roles_title">Roles</span></h3>
             <ul data-i18n="seek.roles">
                 <li>CTO / VP of Engineering</li>
+                <li>Head of Engineering / Engineering Manager</li>
                 <li>Head of AI Engineering / AI platform lead</li>
                 <li>Head of Platform / Infrastructure</li>
                 <li>Principal / Staff Engineer (hands-on architecture)</li>
@@ -1820,13 +1821,13 @@ if (HIRING) document.querySelectorAll('template.hiring-tpl').forEach(t => t.repl
 const translations = {
     en: {
         // Base EN strings are captured from the DOM at startup (see captureEN); only JS-only keys live here.
-        "meta.description_hiring": "Freelance fractional CTO and AI consultant with 15+ years in tech and 7+ as CTO, also open to CTO and Head of AI Engineering roles. AI agents, MCP servers, RAG and automation taken to production, on AWS platforms built to last. Remote, or on-site in Madrid.",
-        "hero.badge_hiring": "Available now · Freelance or full-time · CTO / Head of AI · Madrid & remote",
+        "meta.description_hiring": "Freelance fractional CTO and AI consultant with 15+ years in tech and 7+ as CTO, also open to full-time CTO, Head of Engineering and Engineering Manager roles. AI agents, MCP servers, RAG and automation taken to production, on AWS platforms built to last. Remote, or on-site in Madrid.",
+        "hero.badge_hiring": "Available now · Full-time or B2B · CTO, Head of Engineering, EM · Madrid & remote",
         "about.copied": "Email copied to clipboard",
         "exp.more": "Show earlier roles (2011–2015)",
         "exp.less": "Hide earlier roles",
         "cta.title_hiring": "Building with AI and need someone who has shipped it?",
-        "card.focus_hiring": "CTO · Head of AI Engineering · Fractional CTO",
+        "card.focus_hiring": "CTO · Head of Engineering · Engineering Manager",
         "cta.text_hiring": "Send me the problem you're trying to solve. I reply to every serious message within 48 hours.",
     },
     es: {
@@ -1893,8 +1894,8 @@ const translations = {
         "nav.seeking": "Qué busco",
         "hero.badge": "Freelance · CTO fraccional · Consultoría de IA · Madrid y remoto",
         "hero.services": "Servicios y tarifas",
-        "hero.badge_hiring": "Disponible ya · Freelance o en plantilla · CTO / Head of AI · Madrid y remoto",
-        "meta.description_hiring": "CTO fraccional y consultor de IA freelance, con más de 15 años en tecnología y 7+ como CTO, abierto también a puestos de CTO y Head of AI Engineering. Agentes de IA, servidores MCP, RAG y automatización llevados a producción, sobre plataformas AWS hechas para durar. En remoto o presencial en Madrid.",
+        "hero.badge_hiring": "Disponible ya · En plantilla o B2B · CTO, Head of Engineering, EM · Madrid y remoto",
+        "meta.description_hiring": "CTO fraccional y consultor de IA freelance, con más de 15 años en tecnología y 7+ como CTO, abierto también a puestos en plantilla de CTO, Head of Engineering y Engineering Manager. Agentes de IA, servidores MCP, RAG y automatización llevados a producción, sobre plataformas AWS hechas para durar. En remoto o presencial en Madrid.",
         "hero.headline_top": "IA en producción,",
         "hero.headline_gradient": "sobre plataformas que no se rompen.",
         "hero.subtitle": "<strong>CTO y arquitecto hands-on</strong> con más de 15 años en tech, 8+ en AWS y 7+ como CTO. He liderado dos transformaciones de monolito a microservicios, y hoy construyo funcionalidades con LLMs, servidores MCP y flujos de ingeniería agéntica que funcionan en producción.",
@@ -1906,7 +1907,7 @@ const translations = {
         "hero.migrations": "Migraciones monolito → microservicios",
         "card.sub": "Madrid · Remoto o presencial",
         "card.aria": "Resumen de perfil",
-        "card.focus_l": "Enfoque", "card.focus": "IA en producción · Plataformas cloud · Liderazgo de ingeniería", "card.focus_hiring": "CTO · Head of AI Engineering · CTO fraccional",
+        "card.focus_l": "Enfoque", "card.focus": "IA en producción · Plataformas cloud · Liderazgo de ingeniería", "card.focus_hiring": "CTO · Head of Engineering · Engineering Manager",
         "card.tz_l": "Zona horaria", "card.tz": "CET · equipos en ±3h",
         "card.lang_l": "Idiomas", "card.lang": "Español · Inglés",
         "card.status_l": "Estado", "card.status": "Disponible ya",
@@ -1992,7 +1993,7 @@ const translations = {
         "exp.loc_bcn": "Barcelona, España",
         "exp.loc_spain": "España",
         "exp.sharetech_cto": "<li>Responsable de la <strong>visión tecnológica y el roadmap</strong>; última palabra en arquitectura cloud, build-vs-buy e inversiones de plataforma.</li><li>Lideré squads de ingeniería multifuncionales; definí estándares de <strong>gobernanza de microservicios, fiabilidad y developer experience</strong>.</li><li>Hands-on en <strong>automatización de infraestructura (Terraform, ECS)</strong>, optimización de costes AWS y guardias/observabilidad con Sentry + PagerDuty.</li><li><strong>Contratos con proveedores y partners</strong> (integraciones M2M y ciberseguridad con Telefónica); interlocutor técnico con el Ayuntamiento de Pamplona.</li><li>Herramientas de operaciones y logística: <strong>métricas, SLAs, dashboards de reporting</strong> y optimización de costes.</li><li><strong>Observabilidad end-to-end</strong>: instrumentación OpenTelemetry, Datadog/New Relic, CloudWatch, Kibana, Sentry y guardias con PagerDuty.</li><li>Desarrollo backend hands-on; introduje <strong>flujos asistidos por LLM</strong> en el proceso de ingeniería.</li>",
-        "exp.rideon_cto": "<li><strong>Promoción de Arquitecto a CTO</strong> para liderar toda la estrategia tecnológica de la plataforma de movilidad eSharing (en remoto desde 2020).</li><li>Escalé la organización de ingeniería e introduje <strong>OKRs</strong> en el departamento técnico.</li><li>Impulsé <strong>arquitectura event-driven sobre AWS Kinesis</strong>; optimicé la orquestación de contenedores en <strong>ECS</strong>, reduciendo el coste de infraestructura ~30%.</li><li>Responsable directo de <strong>uptime (99,99%), seguridad y due diligence técnica</strong> con inversores.</li><li><strong>Contratos con proveedores y partners</strong> (M2M y ciberseguridad con Telefónica); interlocutor técnico con los ayuntamientos de <strong>Miami, Dundee, Leicester y Pamplona</strong>.</li><li>Operaciones y logística: herramientas internas, métricas, SLAs y dashboards de reporting.</li><li><strong>Observabilidad end-to-end</strong>: instrumenté todos los servicios con <strong>OpenTracing / OpenTelemetry</strong> (distributed tracing), métricas estructuradas y alertas (New Relic, Datadog, CloudWatch, Kibana, Sentry, PagerDuty) — de la petición a la base de datos.</li>",
+        "exp.rideon_cto": "<li><strong>Promoción de Arquitecto a CTO</strong> para liderar toda la estrategia tecnológica de la plataforma de movilidad eSharing (en remoto desde 2020).</li><li>Escalé la organización de ingeniería e introduje <strong>OKRs</strong> en el departamento técnico.</li><li>Impulsé <strong>arquitectura event-driven sobre AWS Kinesis</strong>; optimicé la orquestación de contenedores en <strong>ECS</strong>, reduciendo el coste de infraestructura ~30%.</li><li>Responsable directo de <strong>uptime (99,99%), seguridad y due diligence técnica</strong> con inversores.</li><li><strong>Contratos con proveedores y partners</strong> (M2M y ciberseguridad con Telefónica); interlocutor técnico con los ayuntamientos de <strong>Miami, Dundee, Leicester y Pamplona</strong>.</li><li>Operaciones y logística: herramientas internas, métricas, SLAs y dashboards de reporting.</li><li><strong>Observabilidad end-to-end</strong>: instrumenté todos los servicios con <strong>OpenTracing / OpenTelemetry</strong> (distributed tracing), métricas estructuradas y alertas (New Relic, Datadog, CloudWatch, Kibana, Sentry, PagerDuty), de la petición a la base de datos.</li>",
         "exp.rideon_arch": "<li>Lideré la re-arquitectura completa: <strong>monolito Clojure legacy → 20+ microservicios containerizados en AWS ECS</strong>.</li><li>Autor de toda la capa de <strong>Infraestructura como Código en Terraform</strong>; CI/CD automatizado con Jenkins, imágenes con Ansible + Packer.</li><li>Observabilidad con Sentry y PagerDuty; eliminé los cuellos de botella que impedían la <strong>escala a nivel de ciudad</strong>.</li>",
         "exp.kimia": "<li>Diseño y entrega de <strong>servicios backend de alto rendimiento en Go</strong>, sobre Redis y Elasticsearch.</li><li>Pipelines de monitorización y alertas en tiempo real que mejoraron los tiempos de respuesta a incidentes y la fiabilidad.</li>",
         "exp.packlink": "<li>Contribuidor clave en el backend de <strong>Packlink Pro y la integración de envíos de eBay</strong>.</li><li>Impulsé la migración de un monolito PHP a <strong>microservicios políglotas (Java, Scala, Python)</strong> con RabbitMQ, Cassandra y Redis.</li><li><strong>Despliegues zero-downtime</strong> en operaciones e-commerce de alto tráfico.</li><li><strong>Monitorización y guardias</strong> de la plataforma: dashboards Kibana/Elasticsearch, CloudWatch, Sentry y PagerDuty para un producto de alta disponibilidad.</li>",
@@ -2044,7 +2045,7 @@ const translations = {
         "seek.title": "Qué busco",
         "seek.intro": "Para ahorrarnos tiempo a ambos: aquí es donde más valor aporto, y el tipo de empresa donde ya lo he hecho.",
         "seek.roles_title": "Roles",
-        "seek.roles": "<li>CTO / VP of Engineering</li><li>Head of AI Engineering / líder de plataforma de IA</li><li>Head of Platform / Infraestructura</li><li>Principal / Staff Engineer (arquitectura hands-on)</li><li>CTO fraccional o proyectos de IA freelance (ver servicios)</li>",
+        "seek.roles": "<li>CTO / VP of Engineering</li><li>Head of Engineering / Engineering Manager</li><li>Head of AI Engineering / líder de plataforma de IA</li><li>Head of Platform / Infraestructura</li><li>Principal / Staff Engineer (arquitectura hands-on)</li><li>CTO fraccional o proyectos de IA freelance (ver servicios)</li>",
         "seek.company_title": "Empresa",
         "seek.company": "<li>Scale-ups pasando de \"funciona\" a \"escala\"</li><li>Empresas de producto con tráfico real y facturas de infra reales</li><li>Equipos llevando funcionalidades de IA/LLM del prototipo a producción</li><li>Movilidad, logística, marketplaces, SaaS</li>",
         "seek.setup_title": "Modalidad",
