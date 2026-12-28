@@ -68,6 +68,14 @@
         if (th === 'light') document.documentElement.setAttribute('data-theme', 'light');
     } catch (e) {}
     document.documentElement.classList.add('js');
+    // Language: "/" is the English page. A visitor whose saved choice, or else whose browser, prefers Spanish
+    // is sent to /es/. Crawlers report English, so both pages stay indexable.
+    try {
+        var saved = localStorage.getItem('lang');
+        var langs = (navigator.languages || [navigator.language || 'en']).map(function (l) { return l.slice(0, 2).toLowerCase(); });
+        var pref = saved === 'es' || saved === 'en' ? saved : (langs.filter(function (l) { return l === 'es' || l === 'en'; })[0] || 'en');
+        if (pref === 'es') location.replace('/es/' + location.hash);
+    } catch (e) {}
     </script>
     <style>
         @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/Inter-400-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
@@ -480,6 +488,10 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 } else {
     reveals.forEach(function (el) { el.classList.add('in'); });
 }
+// The language links remember the choice, so the redirect above respects it next time
+document.querySelectorAll('a[hreflang]').forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('lang', a.getAttribute('hreflang')); } catch (e) {} });
+});
 // Click events for the stats: every [data-track] element reports its name to Umami (no-op if blocked)
 document.addEventListener('click', function (ev) {
     var el = ev.target.closest('[data-track]');
