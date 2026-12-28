@@ -250,7 +250,26 @@
         .contact::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 100% 0%, var(--glow), transparent 55%); }
         .contact h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.3rem, 5vw, 3.7rem); line-height: 1.04; letter-spacing: -0.022em; }
         .contact p { color: var(--text-2); font-size: 1.15rem; max-width: 36rem; margin: 1.3rem 0 2.2rem; }
-        .contact .direct { font-size: 0.92rem; color: var(--text-3); margin: 1.6rem 0 0; }
+        .contact .contact-alt .direct { font: 400 0.92rem/1.5 var(--font-sans); letter-spacing: 0; text-transform: none; color: var(--text-3); margin: 1.2rem 0 0; }
+
+        .contact-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3.5rem; align-items: start; }
+        .contact-alt { margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+        .contact .contact-alt p { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-3); margin: 0 0 1rem; }
+        .cform { display: grid; gap: 1.1rem; background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 1.75rem; }
+        .cform label { display: grid; gap: 0.45rem; font-size: 0.88rem; font-weight: 600; color: var(--text); }
+        .cform input, .cform textarea { font: 400 1rem/1.5 var(--font-sans); color: var(--text); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 0.8rem 0.9rem; width: 100%; transition: border-color 0.15s, box-shadow 0.15s; }
+        .cform textarea { min-height: 8.5rem; resize: vertical; }
+        .cform input::placeholder, .cform textarea::placeholder { color: var(--text-3); }
+        .cform input:focus, .cform textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--glow); }
+        .cform .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+        .cform .btn { justify-self: start; }
+        .cform .btn[disabled] { opacity: 0.6; cursor: progress; }
+        .contact .cform-note { font-size: 0.8rem; color: var(--text-3); margin: 0; max-width: none; }
+        .contact .cform-note a, .contact .cform-status a { color: var(--text-2); text-underline-offset: 3px; }
+        .contact .cform-status { font-size: 0.95rem; margin: 0; max-width: none; border-radius: var(--radius); padding: 0.8rem 0.95rem; }
+        .cform-status:empty { display: none; }
+        .contact .cform-status.ok { color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); }
+        .contact .cform-status.err { color: var(--text); background: var(--surface-2); }
         .contact .direct a { color: var(--text); text-underline-offset: 3px; }
 
         .footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; }
@@ -272,6 +291,7 @@
             .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
             .id-card { max-width: 26rem; }
             .work, .about { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+            .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
             .steps, .cases { grid-template-columns: minmax(0, 1fr); }
             .nav-sec { display: none; }
         }
@@ -330,7 +350,7 @@
             <h1>You want to use AI in your company. <em>You don’t know where to start, or who to believe.</em></h1>
             <p class="hero-sub">I tell you where AI really saves you time and where it doesn’t. And if it makes sense, I build it with you, on top of what you already have and without starting over.</p>
             <div class="cta-row">
-                <a href="mailto:hello@cayetano.dev?subject=I%20want%20to%20use%20AI%20in%20my%20company" class="btn btn-primary" data-track="home-hero-email">Tell me about your case<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a href="#contact" class="btn btn-primary" data-track="home-hero-form">Tell me about your case<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                 <a href="https://cal.com/cayetano-soriano-gallego-0zlkgd/llamada-gratuita-30-minutos" target="_blank" rel="noopener" class="btn btn-outline" data-track="home-hero-call">Book a 30-minute call</a>
             </div>
             <p class="hero-note">You work directly with me, not with a junior team. I reply within 48 hours.</p>
@@ -439,13 +459,32 @@
 <section class="section contact-sec" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
         <div class="contact reveal">
-            <h2 id="contact-title">Tell me what you need</h2>
-            <p>What your company does and what you would like to solve. Two lines are enough. I reply to every serious message within 48 hours.</p>
-            <div class="cta-row">
-                <a href="mailto:hello@cayetano.dev?subject=I%20want%20to%20use%20AI%20in%20my%20company" class="btn btn-primary" data-track="home-contact-email">Tell me about your case<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-                <a href="https://cal.com/cayetano-soriano-gallego-0zlkgd/llamada-gratuita-30-minutos" target="_blank" rel="noopener" class="btn btn-outline" data-track="home-contact-call">Book a 30-minute call</a>
+            <div class="contact-grid">
+                <div>
+                    <h2 id="contact-title">Tell me what you need</h2>
+                    <p>What your company does and what you would like to solve. Two lines are enough. I reply to every serious message within 48 hours.</p>
+                    <div class="contact-alt">
+                        <p>Or, if you prefer</p>
+                        <div class="cta-row">
+                            <a href="https://cal.com/cayetano-soriano-gallego-0zlkgd/llamada-gratuita-30-minutos" target="_blank" rel="noopener" class="btn btn-outline" data-track="home-contact-call">Book a 30-minute call</a>
+                        </div>
+                        <p class="direct">Write to <a href="mailto:hello@cayetano.dev" data-track="home-contact-email">hello@cayetano.dev</a></p>
+                    </div>
+                </div>
+                <form class="cform" id="cform" action="https://formsubmit.co/hello@cayetano.dev" method="POST" data-sending="Sending…" data-ok="Message sent. I will reply within 48 hours.">
+                    <input type="hidden" name="_subject" value="New message from cayetano.dev">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="true">
+                    <input type="hidden" name="_next" value="https://cayetano.dev/?sent=1#contact">
+                    <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <label>Name<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+                    <label>Email<input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+                    <label>What does your company do, and what would you like to solve?<textarea name="message" required maxlength="4000" placeholder="For example: we are a 12-person accounting firm and lose half the morning sorting client email."></textarea></label>
+                    <button class="btn btn-primary" type="submit" data-track="home-contact-form">Send message</button>
+                    <p class="cform-status" id="cformStatus" role="status" aria-live="polite"></p>
+                    <p class="cform-note">When you send the form, your data is used only to answer your enquiry. See the <a href="/privacy/">privacy information</a>.</p>
+                </form>
             </div>
-            <p class="direct">Prefer to write directly? <a href="mailto:hello@cayetano.dev">hello@cayetano.dev</a></p>
         </div>
     </div>
 </section>
@@ -492,6 +531,19 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 document.querySelectorAll('a[hreflang]').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('lang', a.getAttribute('hreflang')); } catch (e) {} });
 });
+// Contact form: a normal POST to FormSubmit, which shows its captcha page and then returns here through _next
+var cform = document.getElementById('cform'), cstatus = document.getElementById('cformStatus');
+var cbtn = cform.querySelector('button'), clabel = cbtn.textContent;
+if (/[?&](enviado|sent)=1/.test(location.search)) {
+    cstatus.className = 'cform-status ok';
+    cstatus.textContent = cform.dataset.ok;
+}
+cform.addEventListener('submit', function (ev) {
+    if (cform.elements._honey.value) { ev.preventDefault(); return; }   // bots fill the hidden field
+    cbtn.disabled = true; cbtn.textContent = cform.dataset.sending;
+});
+// Coming back with the browser's Back button restores the page as it was: make the button usable again
+window.addEventListener('pageshow', function () { cbtn.disabled = false; cbtn.textContent = clabel; });
 // Click events for the stats: every [data-track] element reports its name to Umami (no-op if blocked)
 document.addEventListener('click', function (ev) {
     var el = ev.target.closest('[data-track]');
