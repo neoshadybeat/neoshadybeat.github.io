@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy · Cayetano Soriano Gallego</title>
+    <meta name="description" content="What personal data cayetano.dev handles, why, and how to exercise your rights.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cayetano.dev/privacy/">
+    <link rel="alternate" hreflang="en" href="https://cayetano.dev/privacy/">
+    <link rel="alternate" hreflang="es" href="https://cayetano.dev/es/privacidad/">
+    <link rel="alternate" hreflang="x-default" href="https://cayetano.dev/privacy/">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+    <script>
+    // Same theme choice as the main page: saved preference first, then the system setting.
+    try {
+        var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    } catch (e) {}
+    </script>
+    <style>
+        @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/Inter-400-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+        @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/Inter-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/Inter-500-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+        @font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/Inter-500-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/Inter-600-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+        @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/Inter-600-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400 500; font-display: swap; src: url(/fonts/Newsreader-400-500-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+        @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400 500; font-display: swap; src: url(/fonts/Newsreader-400-500-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        :root {
+            --bg: #121211; --line: #2e2d2a; --text: #efece6; --text-2: #c4bfb5; --text-3: #9a958b; --accent: #ee9a6c;
+            color-scheme: dark;
+        }
+        [data-theme="light"] {
+            --bg: #f6f4ef; --line: #e0dbd1; --text: #1b1a17; --text-2: #4b4842; --text-3: #6b675f; --accent: #a3401f;
+            color-scheme: light;
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; font-size: 16px; line-height: 1.65; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+        .page { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+        .top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+        .top a { color: var(--text-3); text-decoration: none; }
+        .top a:hover { color: var(--text); }
+        .top .name { font-family: 'Newsreader', Georgia, serif; font-size: 1.2rem; font-weight: 500; color: var(--text); }
+        h1 { font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: clamp(2.2rem, 7vw, 3rem); line-height: 1.1; letter-spacing: -0.01em; margin: 3rem 0 0.5rem; }
+        .updated { color: var(--text-3); font-size: 0.85rem; }
+        h2 { font-size: 1.05rem; font-weight: 600; margin: 2.5rem 0 0.6rem; }
+        p { color: var(--text-2); text-wrap: pretty; }
+        p + p { margin-top: 0.85rem; }
+        main a { color: var(--accent); text-underline-offset: 3px; }
+        :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+        .back { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 0.9rem; }
+    </style>
+    <!-- Cookieless analytics (Umami Cloud, EU); data-domains keeps local builds and previews out of the stats -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="e14326d6-765d-4080-afdc-f72cd3f19958" data-domains="cayetano.dev"></script>
+</head>
+<body>
+<div class="page">
+    <header class="top">
+        <a class="name" href="/">Cayetano Soriano Gallego</a>
+        <a href="/es/privacidad/" lang="es" hreflang="es">Versión en español</a>
+    </header>
+    <main>
+        <h1>Privacy</h1>
+        <p class="updated">Last updated: 28 December 2026</p>
+        <h2>Who is responsible</h2>
+        <p>Cayetano Soriano Gallego, Madrid, Spain. Contact: <a href="mailto:hello@cayetano.dev">hello@cayetano.dev</a>.</p>
+        <h2>When you write to me or book a call</h2>
+        <p>If you email me, I receive your address and whatever you write. If you book the free 30-minute call, the booking is handled by Cal.com on my behalf and I receive the name, email address and notes you enter there.</p>
+        <p>I use this only to answer you and to prepare and hold the call. The legal basis is your own request. I do not add you to any mailing list.</p>
+        <p>Cal.com is a US company; see <a href="https://cal.com/privacy" rel="noopener">its privacy policy</a> for how it handles data and international transfers.</p>
+        <h2>Visits to this site</h2>
+        <p>The site sets no cookies and shows no cookie banner because it does not need one. Visit statistics are collected with Umami Cloud, hosted in the EU, without cookies and without building visitor profiles: I see aggregate figures such as pages viewed, referrer, country and device type, and which buttons are clicked.</p>
+        <p>Your language and light/dark preference are stored only in your own browser (localStorage) and are never sent to me.</p>
+        <p>The site is hosted on GitHub Pages. Like any web host, GitHub processes technical request data such as the IP address for security and delivery; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub's privacy statement</a>.</p>
+        <h2>How long I keep it</h2>
+        <p>Enquiries and booking details are kept for as long as needed to deal with them and, where they lead to work together, for as long as the applicable legal obligations require.</p>
+        <h2>Your rights</h2>
+        <p>You can ask for access, rectification, erasure, restriction or objection by writing to <a href="mailto:hello@cayetano.dev">hello@cayetano.dev</a>. You can also lodge a complaint with the Spanish data protection authority (<a href="https://www.aepd.es/" rel="noopener">AEPD</a>) or the authority in your country.</p>
+        <p class="back"><a href="/">← Back to the site</a></p>
+    </main>
+</div>
+</body>
+</html>

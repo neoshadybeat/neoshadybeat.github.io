@@ -6,24 +6,27 @@ Available now: open to CTO, Head of Engineering and Engineering Manager roles, f
 
 ## Profile
 
-- [Website (English)](https://cayetano.dev/): case studies, experience, skills
+- [Website (English)](https://cayetano.dev/): AI consulting for companies, how I work, contact
 - [Sitio web (español)](https://cayetano.dev/es/)
+- [Experience and CV page (English)](https://cayetano.dev/cv/): case studies, experience, skills
+- [Trayectoria y CV (español)](https://cayetano.dev/es/cv/)
 - [CV (PDF, English)](https://cayetano.dev/cv/Cayetano-Soriano-Gallego-CV-EN.pdf)
 - [CV (PDF, español)](https://cayetano.dev/cv/Cayetano-Soriano-Gallego-CV-ES.pdf)
 - [LinkedIn](https://www.linkedin.com/in/csorianogallego)
 - [GitHub](https://github.com/neoshadybeat)
 - Contact: hello@cayetano.dev
 
-## Freelance services (prices exclude VAT)
+## AI consulting for companies
 
-- AI audit: €1,500, 1 week, fixed price (recommended starting point)
-- Automation & AI agents (n8n workflows, AI agents and MCP servers with human approval, evals): from €1,500
-- AI on your company data / RAG with citations, permissions and EU hosting: from €3,500
-- Fractional CTO: €2,000/month for 4 days a month (one a week), 3-month minimum
+- For companies that want to use AI and have nobody technical to lead it: where AI really saves time, where it does not, and building it on top of what they already have.
+- AI audit: one week, ends in a prioritised roadmap the client owns (recommended starting point)
+- Automation and AI agents (n8n workflows, AI agents and MCP servers with human approval, evals)
+- AI on company data: assistant that answers with citations, respects permissions, EU hosting
+- Fractional CTO: ongoing architecture, roadmap, hiring and vendor support
 - Open-source demo: AI back-office agent for an SME (MCP server, Claude agent, human approval, tests, evals): https://github.com/neoshadybeat/agente-pyme-mcp
-- Also on request: voice agents, LLMOps, private AI and EU AI Act, AI project rescue, IoT (quote within 24 h)
-- Remote, or on-site in Madrid. Spanish or English.
-- First 30-minute call free, book it at https://cal.com/cayetano-soriano-gallego-0zlkgd/llamada-gratuita-30-minutos. Details: https://cayetano.dev/#services
+- Remote, or on-site in Madrid. Spanish or English. Scope agreed in writing before work starts; pricing on request.
+- First 30-minute call free, book it at https://cal.com/cayetano-soriano-gallego-0zlkgd/llamada-gratuita-30-minutos, or write to hello@cayetano.dev
+- Privacy: https://cayetano.dev/privacy/
 
 ## Experience
 

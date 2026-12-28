@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cayetano.dev/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cayetano.dev/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cayetano.dev/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cayetano.dev/"/>
@@ -10,9 +10,37 @@
   </url>
   <url>
     <loc>https://cayetano.dev/es/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cayetano.dev/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cayetano.dev/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cayetano.dev/"/>
+  </url>
+  <url>
+    <loc>https://cayetano.dev/cv/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cayetano.dev/cv/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cayetano.dev/es/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cayetano.dev/cv/"/>
+  </url>
+  <url>
+    <loc>https://cayetano.dev/es/cv/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cayetano.dev/cv/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cayetano.dev/es/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cayetano.dev/cv/"/>
+  </url>
+  <url>
+    <loc>https://cayetano.dev/privacy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cayetano.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cayetano.dev/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cayetano.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://cayetano.dev/es/privacidad/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cayetano.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cayetano.dev/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cayetano.dev/privacy/"/>
   </url>
 </urlset>

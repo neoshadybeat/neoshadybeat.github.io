@@ -1,5 +1,6 @@
-// Generates the derived files of the site from index.html:
-//   es/index.html                       static Spanish page (indexable, canonical /es/)
+// Generates the derived files of the CV page from cv/index.html (the home pages, index.html and
+// es/index.html, are hand-written and not touched here):
+//   es/cv/index.html                    static Spanish CV page (indexable, canonical /es/cv/)
 //   cv/Cayetano-Soriano-Gallego-CV-*.pdf downloadable CVs from the print stylesheet
 // Usage (from the repo root):
 //   npm i --no-save playwright-core && node scripts/build.mjs
@@ -23,10 +24,10 @@ const server = http.createServer((req, res) => {
 const base = `http://localhost:${server.address().port}`;
 const browser = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome' });
 
-// Spanish page: render index.html in Spanish and freeze the result, so crawlers get Spanish HTML at /es/.
+// Spanish page: render cv/index.html in Spanish and freeze the result, so crawlers get Spanish HTML at /es/cv/.
 {
   const p = await browser.newPage({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
-  await p.goto(`${base}/?lang=es`, { waitUntil: 'load' });
+  await p.goto(`${base}/cv/?lang=es`, { waitUntil: 'load' });
   let html = await p.evaluate(() => {
     const doc = document.documentElement.cloneNode(true);
     doc.removeAttribute('data-theme');
@@ -34,8 +35,8 @@ const browser = await chromium.launch({ executablePath: process.env.CHROME || '/
     return '<!DOCTYPE html>\n' + doc.outerHTML;
   });
   const swap = (from, to) => { if (!html.includes(from)) throw new Error('es build: missing ' + from); html = html.replaceAll(from, to); };
-  swap('<link rel="canonical" href="https://cayetano.dev/">', '<link rel="canonical" href="https://cayetano.dev/es/">');
-  swap('<meta property="og:url" content="https://cayetano.dev/">', '<meta property="og:url" content="https://cayetano.dev/es/">');
+  swap('<link rel="canonical" href="https://cayetano.dev/cv/">', '<link rel="canonical" href="https://cayetano.dev/es/cv/">');
+  swap('<meta property="og:url" content="https://cayetano.dev/cv/">', '<meta property="og:url" content="https://cayetano.dev/es/cv/">');
   swap('<meta property="og:locale" content="en_US">', '<meta property="og:locale" content="es_ES">');
   swap('<meta property="og:locale:alternate" content="es_ES">', '<meta property="og:locale:alternate" content="en_US">');
   const meta = await p.evaluate(() => ({ title: document.title, desc: document.querySelector('meta[name="description"]').content }));
@@ -43,16 +44,16 @@ const browser = await chromium.launch({ executablePath: process.env.CHROME || '/
              .replace(/(<meta name="twitter:title" content=")[^"]*/, `$1${meta.title.replace(/"/g, '&quot;')}`)
              .replace(/(<meta property="og:description" content=")[^"]*/, `$1${meta.desc.replace(/"/g, '&quot;')}`)
              .replace(/(<meta name="twitter:description" content=")[^"]*/, `$1${meta.desc.replace(/"/g, '&quot;')}`);
-  fs.mkdirSync(path.join(root, 'es'), { recursive: true });
-  fs.writeFileSync(path.join(root, 'es', 'index.html'), html);
-  console.log('wrote es/index.html');
+  fs.mkdirSync(path.join(root, 'es', 'cv'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'es', 'cv', 'index.html'), html);
+  console.log('wrote es/cv/index.html');
   await p.close();
 }
 
 for (const lang of ['en', 'es']) {
   const p = await browser.newPage();
-  // Force the language: '/' otherwise follows the browser locale, which made the EN CV come out in Spanish.
-  await p.goto(lang === 'es' ? `${base}/es/` : `${base}/?lang=en`, { waitUntil: 'load' });
+  // Force the language: '/cv/' otherwise follows the browser locale, which made the EN CV come out in Spanish.
+  await p.goto(lang === 'es' ? `${base}/es/cv/` : `${base}/cv/?lang=en`, { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
   await p.emulateMedia({ media: 'print' });
   const out = path.join(root, 'cv', `Cayetano-Soriano-Gallego-CV-${lang.toUpperCase()}.pdf`);
