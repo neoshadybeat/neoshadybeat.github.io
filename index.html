@@ -7,8 +7,8 @@
     <meta name="description" content="AI consulting for companies: I tell you where AI really saves you time and where it does not, and build it with you. 15+ years in tech, 7 as CTO. Madrid and remote.">
     <meta name="author" content="Cayetano Soriano Gallego">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#4d2038" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f7c8d3" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f1430" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#e9ecf2" media="(prefers-color-scheme: light)">
     <link rel="canonical" href="https://cayetano.dev/">
     <link rel="alternate" hreflang="en" href="https://cayetano.dev/">
     <link rel="alternate" hreflang="es" href="https://cayetano.dev/es/">
@@ -18,13 +18,13 @@
     <meta property="og:url" content="https://cayetano.dev/">
     <meta property="og:title" content="Cayetano Soriano Gallego · AI consulting for companies · Madrid">
     <meta property="og:description" content="AI consulting for companies: I tell you where AI really saves you time and where it does not, and build it with you. 15+ years in tech, 7 as CTO. Madrid and remote.">
-    <meta property="og:image" content="https://cayetano.dev/og-en.png?v=2">
+    <meta property="og:image" content="https://cayetano.dev/og-en.png?v=3">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="es_ES">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://cayetano.dev/og-en.png?v=2">
+    <meta name="twitter:image" content="https://cayetano.dev/og-en.png?v=3">
     <meta name="twitter:title" content="Cayetano Soriano Gallego · AI consulting for companies · Madrid">
     <meta name="twitter:description" content="AI consulting for companies: I tell you where AI really saves you time and where it does not, and build it with you. 15+ years in tech, 7 as CTO. Madrid and remote.">
 
@@ -82,13 +82,13 @@
         /* Carbonless copy paper: white original, pink and yellow copies, filled in with blue ballpoint.
            Dark is the default, light via [data-theme="light"] (same switch as the CV page). */
         :root {
-            --desk: #0f1430; --sheet: #1b2350; --pink: #4d2038; --pink-deep: #7a3654; --yellow: #5c4812;
+            --desk: #0f1430; --sheet: #1b2350; --pink: #5a2742; --yellow: #5c4812;
             --text: #eef0fb; --text-2: #c5cae6; --rule: #46508a; --edge: #97a0d4;
             --ink: #aeb8ff; --on-ink: #0f1430; --field: #2434c4; --ok: #86dcb8;
             color-scheme: dark;
         }
         [data-theme="light"] {
-            --desk: #e9ecf2; --sheet: #ffffff; --pink: #f7c8d3; --pink-deep: #ec9db0; --yellow: #fbe38e;
+            --desk: #e9ecf2; --sheet: #ffffff; --pink: #f7c8d3; --yellow: #fbe38e;
             --text: #131a3a; --text-2: #3d4566; --rule: #c2c8da; --edge: #59618a;
             --ink: #1f2fbf; --on-ink: #ffffff; --field: #1f2fbf; --ok: #0a6b4b;
             color-scheme: light;
@@ -116,7 +116,7 @@
         .sheet { background: var(--sheet); -webkit-mask: radial-gradient(circle 4.5px at 9px 0, transparent 96%, #000) 0 0 / 18px 100% repeat-x; mask: radial-gradient(circle 4.5px at 9px 0, transparent 96%, #000) 0 0 / 18px 100% repeat-x; }
 
         /* Nav */
-        .navbar { position: sticky; top: 0; z-index: 100; background: var(--pink); transition: background-color 0.2s; }
+        .navbar { position: sticky; top: 0; z-index: 100; background: var(--desk); transition: background-color 0.2s; }
         .navbar.scrolled { background: var(--sheet); border-bottom: 1px solid var(--rule); }
         .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 72px; }
         .brand { display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; line-height: 1.2; }
@@ -139,7 +139,7 @@
         .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
         /* Hero: the visitor decides on the paperwork the agent prepared */
-        .hero { background: var(--pink); padding: 3.5rem 0 4.5rem; }
+        .hero { padding: 3.5rem 0 4.5rem; }
         .hero-grid { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr); gap: 4.5rem; align-items: start; }
         .hero h1 span { display: block; }
         .hero h1 span + span { margin-top: 0.22em; }
@@ -149,7 +149,7 @@
         .pad { position: relative; align-self: end; margin: 1rem 0 -7rem; z-index: 2; }
         .copy { position: absolute; inset: 0; transform-origin: 50% 0; }
         .copy-y { background: var(--yellow); transform: rotate(3.2deg); }
-        .copy-p { background: var(--pink-deep); transform: rotate(1.5deg); }
+        .copy-p { background: var(--pink); transform: rotate(1.5deg); }
         .quote { position: relative; padding: 2.4rem 2rem 2rem; }
         .quote h2 { font-size: 1.75rem; }
         .quote-client { color: var(--text-2); margin-top: 0.3rem; }
@@ -466,7 +466,7 @@ function toggleTheme() {
     try { localStorage.setItem('theme', next); } catch (e) {}
 }
 document.getElementById('year').textContent = new Date().getFullYear();
-// Nav turns from pink to white once the page is scrolled
+// Nav turns white once the page is scrolled
 var navbar = document.getElementById('navbar');
 function onScroll() { navbar.classList.toggle('scrolled', window.scrollY > 8); }
 window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
